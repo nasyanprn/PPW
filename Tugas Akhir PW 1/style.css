@@ -1,8 +1,8 @@
 :root{
-  --bg: #fff7fa;
+  --bg: #f0f4f8;  /* Ubah dari pink ke blue-gray soft */
   --card: #ffffff;
-  --soft-pink: #ffd9e8;
-  --accent: #ffb6cc;
+  --soft-pink: #a8dadc;  /* Ubah ke soft teal */
+  --accent: #457b9d;  /* Ubah ke ocean blue */
   --muted: #6b6b6b;
   --radius: 12px;
   --shadow: 0 6px 18px rgba(15,15,15,0.06);
@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 body{
   margin:0;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;  /* Ubah font ke Inter */
   background:var(--bg);
   color:#333;
 }
@@ -26,8 +26,8 @@ body{
 
 /* Header */
 .site-header{
-  background: linear-gradient(90deg, rgba(255,217,232,0.7), rgba(255,239,244,0.6));
-  border-bottom: 1px solid rgba(255,182,204,0.35);
+  background: linear-gradient(90deg, rgba(168,218,220,0.7), rgba(240,244,248,0.8));  /* Gradasi biru soft */
+  border-bottom: 1px solid rgba(69,123,157,0.35);
   padding-bottom:10px;
 }
 
@@ -50,7 +50,7 @@ body{
 .name{
   margin:0;
   font-size:22px;
-  color:#842c4d;
+  color:#1d3557;  /* Dark blue */
 }
 .role{
   margin:0;
@@ -67,13 +67,13 @@ body{
 }
 .nav a{
   text-decoration:none;
-  color:#6b3d45;
+  color:#457b9d;  /* Ocean blue */
   font-weight:600;
   padding:6px 12px;
   border-radius:8px;
 }
 .nav a:hover{
-  background:rgba(255,182,204,0.25);
+  background:rgba(168,218,220,0.35);
 }
 
 /* Card Style */
@@ -86,7 +86,7 @@ body{
 }
 .card h2{
   margin-top:0;
-  color:#8a2b3b;
+  color:#1d3557;  /* Dark blue */
 }
 
 /* Skills */
@@ -103,7 +103,7 @@ body{
   padding:6px 12px;
   border-radius:999px;
   font-size:13px;
-  color:#4a1f28;
+  color:#1d3557;  /* Dark blue text */
 }
 
 /* Education */
@@ -112,7 +112,7 @@ body{
 }
 .edu-item h3{
   margin:0;
-  color:#a13754;
+  color:#457b9d;  /* Ocean blue */
 }
 .edu-item p{
   margin:4px 0 0 0;
@@ -122,17 +122,17 @@ body{
 /* Project */
 .project{
   margin-bottom:14px;
-  border-bottom:1px dashed rgba(220,180,190,0.3);
+  border-bottom:1px dashed rgba(168,218,220,0.4);
   padding-bottom:10px;
 }
 .project h3{
   margin:0;
-  color:#a13754;
+  color:#457b9d;  /* Ocean blue */
 }
 .btn{
   display:inline-block;
   background:var(--soft-pink);
-  color:#5a2630;
+  color:#1d3557;  /* Dark blue text */
   padding:8px 12px;
   border-radius:10px;
   font-weight:600;
@@ -141,11 +141,12 @@ body{
 }
 .btn:hover{
   background:var(--accent);
+  color:#fff;  /* White text on hover */
 }
 
 /* Contact */
 .contact-card a{
-  color:#8a2b3b;
+  color:#457b9d;  /* Ocean blue */
   text-decoration:none;
 }
 .contact-card a:hover{
@@ -158,5 +159,5 @@ body{
   font-size:14px;
   color:var(--muted);
   padding:20px 0;
-  border-top:1px solid rgba(255,182,204,0.3);
+  border-top:1px solid rgba(168,218,220,0.4);
 }
