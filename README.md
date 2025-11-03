@@ -28,6 +28,13 @@ Portfolio website ini dibuat sebagai bagian dari Tugas Akhir Pengembangan Web 1.
 
 Repository: \[nasyanprn/PPW](https://github.com/nasyanprn/PPW)
 
+## 🖼️ Screenshot Git Log
+
+Berikut tampilan riwayat commit pada repository ini:
+
+![Git Log](assets/gitlog.png)
+
+
 
 
 \## 🛠️ Teknologi yang Digunakan
